@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f9fafb;
+  min-height: 100dvh;
+}
+
+#app {
+  min-height: 100dvh;
+}
